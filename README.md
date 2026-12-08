@@ -19,13 +19,13 @@ This career pack brings together my professional CV, data analytics projects, in
 ### Featured Projects
 
 1. **Olist E-Commerce Data Analysis (Capstone)**
-   [Insert capstone repository link]
+   [https://github.com/mercylyneongach-eng/plp-capstone-a-mercylyne-ongach.git]
 
 2. **Assignment 1**
-   [Insert repository link]
+   [https://github.com/mercylyneongach-eng/plp-da-a7-pesapap-growth-analytics.git]
 
 3. **Assignment 2**
-   [Insert repository link]
+   [https://github.com/mercylyneongach-eng/plp-da-a1-gikomba-stall-analysis.git]
 
 ## LinkedIn
 
