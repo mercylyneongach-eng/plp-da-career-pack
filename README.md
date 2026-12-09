@@ -31,7 +31,7 @@ This career pack brings together my professional CV, data analytics projects, in
 
 **LinkedIn Profile:** [Insert LinkedIn profile link]
 
-**Capstone Project Post:** [Insert LinkedIn post link]
+**Capstone Project Post:** [https://lnkd.in/p/deimgkGn]
 
 ## Career Pack Contents
 
