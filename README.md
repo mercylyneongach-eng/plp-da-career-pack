@@ -29,7 +29,9 @@ This career pack brings together my professional CV, data analytics projects, in
 
 ## LinkedIn
 
-**LinkedIn Profile:** [Insert LinkedIn profile link]
+**LinkedIn Profile:** [www.linkedin.com/in/
+mercylyne-ongach-217a402b6]
+
 
 **Capstone Project Post:** [https://lnkd.in/p/deimgkGn]
 
